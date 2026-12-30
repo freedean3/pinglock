@@ -1,0 +1,24 @@
+WestLock License
+Copyright (c) 2026 the WestLock author. All rights reserved.
+
+You may:
+- download, install and use WestLock for free, for personal use
+- share a link to the official WestLock download page
+
+Without written permission from the author, you may not:
+- re-upload or hand out copies of WestLock, changed or unchanged
+- sell WestLock or charge for access to it
+- present WestLock as your own work
+
+These terms apply to WestLock 1.2.1 and later. If the author sent you a copy
+directly for testing, you may use that copy under the same terms.
+
+WestLock includes open source software, such as Electron, Chromium, React,
+Tailwind CSS and Lucide. Those parts keep their own licenses, and nothing
+here limits the rights those licenses give you.
+
+WestLock is not made by, connected to or approved by Epic Games.
+
+WestLock is provided "as is", without warranty of any kind. To the extent
+the law allows, the author is not liable for any damage, loss, or action
+taken against a game account that results from using it.
