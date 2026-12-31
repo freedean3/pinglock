@@ -1,24 +1,25 @@
-WestLock License
-Copyright (c) 2026 the WestLock author. All rights reserved.
+PingLock License
+Copyright (c) 2026 the PingLock author. All rights reserved.
 
 You may:
-- download, install and use WestLock for free, for personal use
-- share a link to the official WestLock download page
+- download, install and use PingLock for free, for personal use
+- share a link to the official PingLock download page
 
 Without written permission from the author, you may not:
-- re-upload or hand out copies of WestLock, changed or unchanged
-- sell WestLock or charge for access to it
-- present WestLock as your own work
+- re-upload or hand out copies of PingLock, changed or unchanged
+- sell PingLock or charge for access to it
+- present PingLock as your own work
 
-These terms apply to WestLock 1.2.1 and later. If the author sent you a copy
+PingLock was called WestLock before version 1.3.0. These terms apply to
+WestLock 1.2.1 and to every version of PingLock. If the author sent you a copy
 directly for testing, you may use that copy under the same terms.
 
-WestLock includes open source software, such as Electron, Chromium, React,
+PingLock includes open source software, such as Electron, Chromium, React,
 Tailwind CSS and Lucide. Those parts keep their own licenses, and nothing
 here limits the rights those licenses give you.
 
-WestLock is not made by, connected to or approved by Epic Games.
+PingLock is not made by, connected to or approved by Epic Games.
 
-WestLock is provided "as is", without warranty of any kind. To the extent
+PingLock is provided "as is", without warranty of any kind. To the extent
 the law allows, the author is not liable for any damage, loss, or action
 taken against a game account that results from using it.
